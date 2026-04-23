@@ -1,0 +1,13 @@
+.username-input {
+  border: 1px solid #ccc; 
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  outline: none;  
+  transition: border-color 0.3s; 
+}
+
+.username-input:focus {
+  border-color: #7ab6f7; 
+}
